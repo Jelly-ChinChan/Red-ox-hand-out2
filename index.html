@@ -18,6 +18,7 @@
       --chalk-green: #86efac;
       --chalk-red: #f87171;
       --chalk-pink: #f472b6;
+      --chalk-purple: #c084fc;
       --highlight-bg: rgba(253, 224, 71, 0.18);
       --section-box-bg: rgba(0, 0, 0, 0.22);
       --reaction-bg: rgba(0, 0, 0, 0.35);
@@ -46,6 +47,7 @@
       --chalk-green: #15803d;
       --chalk-red: #b91c1c;
       --chalk-pink: #be185d;
+      --chalk-purple: #7e22ce;
       --highlight-bg: #fef3c7;
       --section-box-bg: #f1f5f9;
       --reaction-bg: #e2e8f0;
@@ -516,7 +518,7 @@
           <div class="sub-head" style="color:var(--chalk-yellow);">1. 金屬活性序列（由強到弱）</div>
           <div class="series-line">
             Li Rb <span class="circled-el">K</span> Cs Ba Sr Ca <span class="circled-el">Na</span> Mg Al<br>
-            Mn <span class="paren-el">(C)</span> <span class="circled-el">Zn</span> Cr Fe Co Ni Sn Pb <span class="circled-el" style="border-color:var(--chalk-cyan); color:var(--chalk-cyan);">H</span><br>
+            Mn <span class="paren-el">(C)</span> <span class="circled-el" style="border-color:var(--chalk-green); color:var(--chalk-green);">Zn</span> Cr Fe Co Ni Sn Pb <span class="circled-el" style="border-color:var(--chalk-cyan); color:var(--chalk-cyan);">H</span><br>
             <span class="circled-el" style="border-color:var(--chalk-pink); color:var(--chalk-pink);">Cu</span> Hg <span class="circled-el" style="border-color:var(--chalk-pink); color:var(--chalk-pink);">Ag</span> Pt Au
           </div>
         </div>
@@ -557,9 +559,9 @@
             <text x="268" y="75" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow);">K</text>
             <text x="268" y="38" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow);">+2.93</text>
 
-            <!-- 相對電位差括弧（Zn 與 Cu 間：1.10 V） -->
-            <path d="M 96 22 Q 156 12 216 22" fill="none" stroke="var(--chalk-yellow)" stroke-width="1.4" />
-            <text x="156" y="12" text-anchor="middle" class="svg-text" style="fill:var(--chalk-yellow); font-size:10px;">ΔE ＝ 1.10 V</text>
+            <!-- 相對電位差括弧（Zn 與 Cu 間：1.10 V，紫色） -->
+            <path d="M 96 22 Q 156 12 216 22" fill="none" stroke="var(--chalk-purple)" stroke-width="1.6" />
+            <text x="156" y="12" text-anchor="middle" class="svg-text" style="fill:var(--chalk-purple); font-size:10px;">ΔE ＝ 1.10 V</text>
 
             <!-- 底部活性方向箭頭 -->
             <line x1="185" y1="94" x2="294" y2="94" stroke="var(--chalk-yellow)" stroke-width="1.8" marker-end="url(#arr-right)" />
