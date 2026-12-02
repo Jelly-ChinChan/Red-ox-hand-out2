@@ -320,11 +320,12 @@
     .note-pill {
       display: block;
       text-align: center;
-      padding: 4px 7px;
+      padding: 5px 7px;
       border-radius: 4px;
       background: var(--highlight-bg);
       color: var(--chalk-yellow);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
+      line-height: 1.48;
       font-weight: 700;
       margin-top: auto;
     }
@@ -779,7 +780,7 @@
         </div>
       </div>
 
-      <!-- 欄位五：實戰例題與置換反應推論 -->
+      <!-- 欄位五：實戰例題與置換推論 -->
       <div class="col-card">
         <div class="col-title">
           <span>五、實戰例題與置換推論</span>
@@ -788,21 +789,26 @@
 
         <div class="reaction-box" style="border-left: 3px solid var(--chalk-pink); padding:7px;">
           <div class="sub-head" style="color:var(--chalk-pink);">1. Cu 與 Ag 氧化電位比較</div>
-          <div style="font-size:0.75rem; line-height:1.52;">
+          <div style="font-size:0.74rem; line-height:1.52;">
             已知：Cu → Cu<sup>2+</sup> ＋ 2e<sup>-</sup>，<i>E</i>° ＝ -0.34 V<br>
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ag → Ag<sup>+</sup> ＋ e<sup>-</sup>，<i>E</i>° ＝ -0.80 V<br>
             因 -0.34 ＞ -0.80，故氧化電位：<span class="gold-glow" style="padding:0 5px; border-radius:4px;">Cu ＞ Ag</span><br>
             • 表示 <b>Cu 比 Ag 更易發生氧化反應</b>（失電子）。<br>
-            • 但兩者 <b><i>E</i>° ＜ 0</b>，故 Cu 及 Ag 的活性都算小。
+            • 但兩者 <b><i>E</i>° ＜ 0</b>，只能代表 Cu 及 Ag 的活性都算小，只是「<b>不容易</b>」氧化，並不代表 Cu 或 Ag 他們「<b>不會</b>」發生氧化。<br>
+            • <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">若把 Cu 跟 Ag 放在一起且在空氣中，Cu 會比 Ag 先氧化生鏽。</span>
           </div>
         </div>
 
         <div class="section-box" style="border-left-color: var(--chalk-yellow); padding:7px;">
-          <div class="sub-head" style="color:var(--chalk-yellow);">2. 放一起會反應嗎？與 Na／Zn 類比</div>
-          <div style="font-size:0.75rem; line-height:1.52;">
-            • 若把 <b>Cu 跟 Ag 放在一起，不會發生反應</b>（缺少可被還原的離子，如 Ag<sup>+</sup>）。<br>
-            • 同理，<b>Na 比 Zn 更容易變成離子</b>：<br>
-            <div class="chem-eq-hero" style="font-size:0.74rem; color:var(--chalk-cyan); margin:3px 0;">
+          <div class="sub-head" style="color:var(--chalk-yellow);">2. 電位比較與 Na／Zn 類比</div>
+          <div style="font-size:0.74rem; line-height:1.52;">
+            已知：Na → Na<sup>+</sup> ＋ e<sup>-</sup>，<i>E</i>° ＝ 2.71 V<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Zn → Zn<sup>2+</sup> ＋ 2e<sup>-</sup>，<i>E</i>° ＝ 0.76 V<br>
+            因 2.71 ＞ 0.76，故氧化電位：<span class="gold-glow" style="padding:0 5px; border-radius:4px;">Na ＞ Zn</span><br>
+            • 表示 <b>Na 比 Zn 更易發生氧化反應</b>（失電子）。<br>
+            • 兩者 <b><i>E</i>° ＞ 0</b>，只能代表 Na 及 Zn 的活性算大，只是「<b>容易</b>」氧化，並不代表 Na 或 Zn 他們「<b>一定會</b>」發生氧化。<br>
+            • 要使用化學方程式來表示：<span class="cloze" style="color:var(--chalk-green); font-weight:bold;">Na 比 Zn 更容易變成陽離子或是形成氧化物。</span>
+            <div class="chem-eq-hero" style="font-size:0.73rem; color:var(--chalk-cyan); margin:4px 0 0 0;">
               Na ＋ ZnO → Na<sub>2</sub>O ＋ Zn<br>
               2Na ＋ Zn<sup>2+</sup> → 2Na<sup>+</sup> ＋ Zn
             </div>
@@ -810,7 +816,7 @@
         </div>
 
         <div class="note-pill">
-          ⚠️ 展哥陷阱：氧化電位高 ≠ 放一起就反應，需有「氧化劑／離子」！
+          ⚠️ 展哥陷阱：氧化電位高 ≠ 一定發生會氧化；氧化電位低 ≠ 一定不會氧化。電位只是相對的概念，金屬 <i>E</i>°＞0 或是 <i>E</i>°＜0 只是相對於 H 來說的活性高低，並沒有特殊的含義。
         </div>
       </div>
 
@@ -945,27 +951,27 @@
         question: "已知 Cu → Cu²⁺ + 2e⁻（E° ＝ -0.34 V）與 Ag → Ag⁺ + e⁻（E° ＝ -0.80 V）。下列推論何者正確？",
         options: [
           "A. 因為 -0.34 ＜ -0.80，所以 Ag 比 Cu 更易發生氧化反應",
-          "B. Cu 與 Ag 的 E° 均小於 0，代表兩者活性都算小",
-          "C. 把乾燥的 Cu 塊與 Ag 塊放在一起，會立刻發生置換反應",
-          "D. 因為 Na 比 Zn 活性小，所以 Na 無法還原 Zn²⁺",
+          "B. Cu 與 Ag 的 E° 均小於 0，只是代表活性算小、不容易氧化，並非完全不會氧化；在空氣中 Cu 會比 Ag 先氧化生鏽",
+          "C. 因為 E° ＞ 0 的金屬「一定會」發生氧化，所以 Zn 塊放著一定會立刻氧化",
+          "D. 因為 Na 氧化電位小於 Zn，所以 Na 無法還原 Zn²⁺",
           "E. Ag 比 Cu 更容易失去電子變成 Ag⁺"
         ],
         answer: 1,
-        explanation: "【展氏新解解析】：<br>• -0.34 ＞ -0.80，故氧化電位 Cu ＞ Ag，Cu 比 Ag 更易失電子；但兩者 E° 皆小於 0，活性都算小。<br>• Cu 塊與 Ag 塊放在一起不會發生反應；Na 活性大於 Zn，可將 Zn²⁺ 還原為 Zn。故選 B。"
+        explanation: "【展氏新解解析】：<br>• -0.34 ＞ -0.80，故氧化電位 Cu ＞ Ag，Cu 比 Ag 更易失電子；但 E° ＜ 0 只是表示活性算小、不容易氧化，並非不會氧化，在空氣中 Cu 會比 Ag 先氧化生鏽。<br>• E° ＞ 0 只是表示容易氧化，並非「一定會」氧化；Na 氧化電位（2.71 V）大於 Zn（0.76 V），可將 Zn²⁺ 還原為 Zn。故選 B。"
       },
       {
         id: 4,
-        level: "國中實驗與置換反應",
-        question: "某同學在複習國中「金屬活性大小比較實驗」與高中氧化還原電位時，整理了下列說法，何者正確？",
+        level: "電位相對性與置換推論",
+        question: "已知 Na → Na⁺ + e⁻（E° ＝ 2.71 V）與 Zn → Zn²⁺ + 2e⁻（E° ＝ 0.76 V）。關於電位正負號與化學方程式推論，下列何者正確？",
         options: [
-          "A. 國中活性實驗只能看外觀，與氧化還原電位沒有關聯",
-          "B. 若 Na 比 Zn 更容易變成離子，則 Na 與 Zn²⁺ 共存時可發生 2Na + Zn²⁺ → 2Na⁺ + Zn",
-          "C. 氧化電位比 H 小的金屬，遇到酸一定會劇烈冒出 H₂ 氣泡",
-          "D. 只要比較兩個金屬的氧化電位，就能推知它們單獨放在一起時的反應速率",
-          "E. Ag 的氧化電位為 -0.80 V，表示 Ag 失去電子的能力比 Zn 強"
+          "A. 氧化電位高代表「一定會發生氧化」，氧化電位低代表「一定不會氧化」",
+          "B. E° ＞ 0 或 E° ＜ 0 只是相對於 H 的活性高低，並沒有特殊含義",
+          "C. 因 2.71 ＞ 0.76，表示 Zn 比 Na 更容易變成陽離子或形成氧化物",
+          "D. 氧化電位是絕對數值，與 H 基準無關",
+          "E. Cu 與 Ag 的 E° 皆小於 0，因此在空氣中兩者完全不會氧化"
         ],
         answer: 1,
-        explanation: "【展氏新解解析】：<br>• 國中活性實驗的本質正是金屬失電子／氧化能力的差異。<br>• Na 活性大於 Zn、更容易變成 Na⁺，因此可將 Zn²⁺ 還原為 Zn（2Na + Zn²⁺ → 2Na⁺ + Zn）。故選 B。"
+        explanation: "【展氏新解解析】：<br>• 電位是相對概念，E° ＞ 0 或 E° ＜ 0 只是相對於 H 來說的活性高低，沒有特殊含義；氧化電位高 ≠ 一定會氧化，氧化電位低 ≠ 一定不會氧化。<br>• 因 Na（2.71 V）＞ Zn（0.76 V），Na 比 Zn 更容易變成陽離子或形成氧化物，如 Na + ZnO → Na₂O + Zn、2Na + Zn²⁺ → 2Na⁺ + Zn。故選 B。"
       }
     ];
 
